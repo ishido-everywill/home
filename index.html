@@ -49,6 +49,12 @@
   .footer__oshirase a{transition:opacity 0.3s}
   .footer__oshirase a:hover{opacity:0.7}
   .footer__oshirase span{display:inline-block}
+  /* 足元のリンクの並び：言葉の途中で折り返さない・間を詰める・収まらない幅はリンク単位で2段に（2026-12-21） */
+  .footer__links a{white-space:nowrap}
+  @media (min-width: 1100px){
+    .footer__copy{flex-shrink:0;margin-right:1.5rem}
+    .footer__links{gap:0.5rem 1.5rem;flex-wrap:wrap;justify-content:flex-end}
+  }
   @media (max-width: 1099px){
     .footer__oshirase{padding:1rem 0.9375rem 0;text-align:left;font-size:0.625rem}
     /* お知らせの行と重ならないよう、足元の行の高さを中身に合わせる（スマホ幅だけ） */
