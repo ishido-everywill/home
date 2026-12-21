@@ -43,6 +43,18 @@
         y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
     })(window, document, "clarity", "script", "ylfbpdaoep");
 </script>
+<style>
+  /* 足元の「重要なお知らせ」（リンクの並びの上に1行で置く・2026-12-21） */
+  .footer__oshirase{padding:1.5rem 7.5rem 0;text-align:right;font-size:1rem;line-height:1.6}
+  .footer__oshirase a{transition:opacity 0.3s}
+  .footer__oshirase a:hover{opacity:0.7}
+  .footer__oshirase span{display:inline-block}
+  @media (max-width: 1099px){
+    .footer__oshirase{padding:1rem 0.9375rem 0;text-align:left;font-size:0.625rem}
+    /* お知らせの行と重ならないよう、足元の行の高さを中身に合わせる（スマホ幅だけ） */
+    .footer__inner{height:auto;min-height:5rem;padding-top:0.75rem;padding-bottom:1rem}
+  }
+</style>
 </head>
 <body>
 <div class="device">
@@ -527,10 +539,10 @@
         </div>
       </dl>
     </div>
+    <div class="footer__oshirase"><a href="https://toriiku-jp.com/oshirase-20261221.html"><span>重要なお知らせ：</span><span>本人確認の情報に関するお詫びとお問い合わせ窓口のご案内</span></a></div>
     <div class="footer__inner">
       <p class="footer__copy">&copy; Every WiLL Inc.</p>
       <ul class="footer__links">
-        <li><a href="https://toriiku-jp.com/oshirase-20261221.html">重要なお知らせ</a></li>
         <li><a href="shop.html">お買い物はトリイクから</a></li>
         <li><a href="https://everywill-jp.com/" target="_blank" rel="noopener">運営会社</a></li>
         <li><a href="https://toriiku-jp.com/terms.html#home" target="_blank" rel="noopener">利用規約</a></li>
