@@ -13,7 +13,6 @@
   changes    : 変更点の短い説明（記録用。画面には出さない）
 */
 window.TORIIKU_PT = {
-  "2026-11": { maxPerSlip: 22, yearMax: "7,000〜8,000", friend: 10, friendImg: "img/merit-friend-1.webp" },
   "2026-12": {
     maxPerSlip: 20, yearMax: "7,000〜8,000", friend: 30, friendImg: "img/merit-friend-1-30pt.webp", change: true,
     changes: [
@@ -21,5 +20,6 @@ window.TORIIKU_PT = {
       "月利用回数ボーナス",
       "お友だち紹介のポイント（10pt→30pt）"
     ]
-  }
+  },
+  "2027-01": { maxPerSlip: 20, yearMax: "7,000〜8,000", friend: 30, friendImg: "img/merit-friend-1-30pt.webp" }
 };

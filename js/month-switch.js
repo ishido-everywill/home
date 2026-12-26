@@ -119,7 +119,7 @@
         nextB.hidden = false;
         moveIds(nextB);
         if (nextB.getAttribute('data-nochange') === 'yes') {
-          empty.textContent = nm + '月のポイントに変更はありません（' + m + '月と同じです）。';
+          empty.textContent = nm + '月のポイントは、' + m + '月と同じです。';
           empty.hidden = false;
         }
       } else {
